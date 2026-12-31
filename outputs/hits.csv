@@ -1,0 +1,7 @@
+task,policy,times_best,releases,mean_rank_of_12
+A,Highest AUROC,0,8,5.125
+A,Lowest Brier,0,8,6.625
+A,Highest net benefit,2,8,5.0
+B,Highest AUROC,1,7,5.714285714285714
+B,Lowest Brier,1,7,4.857142857142857
+B,Highest net benefit,1,7,6.142857142857143

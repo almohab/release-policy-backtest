@@ -1,0 +1,15 @@
+what,from_period,change,what_CDC_or_we_say,codebook,source
+HbA1c,2005-2006,New laboratory and equipment,CDC withdrew its conversion equation; use the original data,GHB_D,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/GHB_D.htm
+HbA1c,2007-2008,New equipment,CDC noted a shift to higher values in 2007-2010,GHB_E,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/GHB_E.htm
+HbA1c,2013-2014,New laboratory,No conversion given,GHB_H,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/GHB_H.htm
+HbA1c,2021-2023,New analyzer during the period,CDC: no correction needed,GHB_L,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/GHB_L.htm
+Urine creatinine,2007-2008,New method (Jaffe to enzymatic),CDC gives equations for the years before 2007,ALB_CR_E,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/ALB_CR_E.htm
+Urine albumin,2021-2023,New method (immunoassay to mass spectrometry),CDC gives equations; the outcome itself is affected,ALB_CR_L,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/ALB_CR_L.htm
+Serum creatinine,1999-2000,Not standardized,CDC highly recommends a correction,LAB18,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/LAB18.htm
+Serum creatinine,2005-2006,Not standardized,CDC highly recommends a correction,BIOPRO_D,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/BIOPRO_D.htm
+Blood count,2013-2014,"New analyzer; RDW and white cells higher, MCHC lower",No conversion given; CDC advises caution,CBC_H,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/CBC_H.htm
+Routine chemistry,2017-2018,New laboratory and analyzer,CDC gives equations for several tests,BIOPRO_J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+Routine chemistry,2021-2023,New analyzer,CDC gives equations for several tests,BIOPRO_L,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BIOPRO_L.htm
+Age,2007-2008,Oldest age group reported as 80+ (was 85+),Cap age at 80 in every period,DEMO_E,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DEMO_E.htm
+Pregnancy,2007-2008,Reported for ages 20-44 only (was 8-59),Some pregnancies can no longer be identified,DEMO_E,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DEMO_E.htm
+Survey,2021-2023,"15-month gap; many people interviewed, not examined",Report this period separately as well,DEMO_L,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DEMO_L.htm

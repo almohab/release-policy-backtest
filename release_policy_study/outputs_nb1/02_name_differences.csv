@@ -1,0 +1,10 @@
+period,file,issue,detail
+1999-2000,KIQ,different name,KIQ020 -> KIQ022
+1999-2000,KIQ,variable absent,KIQ025
+2001-2002,L40_B,different name,LBDSCR -> LBXSCR
+2001-2002,L40_B,different name,LBDSTB -> LBXSTB
+2001-2002,L40_B,different name,LBDSPH -> LBXSPH
+2001-2002,L40_B,different name,LBDSAPSI -> LBXSAPSI
+2001-2002,L40_B,different name,LBDSLDSI -> LBXSLDSI
+2005-2006,DIQ_D,different name,DID070 -> DIQ070
+2007-2008,DIQ_E,different name,DID070 -> DIQ070

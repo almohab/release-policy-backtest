@@ -1,0 +1,12 @@
+{
+  "MIN_AGE": 20,
+  "HBA1C_CUTOFF": 6.5,
+  "HBA1C_CUTOFF_ALT": 5.7,
+  "ACR_CUTOFF": 30.0,
+  "MIN_LABS_PRESENT": 18,
+  "MIN_CASES": 100,
+  "N_TRAIN_START": 3,
+  "python": "3.13.18",
+  "pandas": "3.0.5",
+  "numpy": "2.5.3"
+}

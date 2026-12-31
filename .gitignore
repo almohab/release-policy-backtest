@@ -1,0 +1,9 @@
+raw_nhanes/
+knhanes_raw/
+outputs_knhanes/
+*.sav
+*.sas7bdat
+*.xpt
+*.csv.gz
+__pycache__/
+.ipynb_checkpoints/

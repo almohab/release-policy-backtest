@@ -1,0 +1,55 @@
+task,scenario,version,algo,params,cv_logloss,chosen
+B,raw_creatinine,2,LR,"{""C"": 0.03}",0.3242247527923405,True
+B,raw_creatinine,2,SPL,"{""C"": 0.003}",0.32156611186248646,True
+B,raw_creatinine,2,RF,"{""max_features"": 0.33, ""min_samples_leaf"": 10}",0.32136872453600257,True
+B,raw_creatinine,2,XGB,"{""max_depth"": 2, ""n_estimators"": 150, ""min_child_weight"": 5}",0.3218495712675359,True
+B,raw_creatinine,2,LGB,"{""num_leaves"": 4, ""n_estimators"": 150, ""min_child_samples"": 50}",0.32092971003796067,True
+B,raw_creatinine,2,CAT,"{""depth"": 6, ""iterations"": 200, ""l2_leaf_reg"": 10}",0.31965435279169674,True
+B,raw_creatinine,3,LR,"{""C"": 0.01}",0.32057236196330896,True
+B,raw_creatinine,3,SPL,"{""C"": 0.001}",0.3166511406675684,True
+B,raw_creatinine,3,RF,"{""max_features"": 0.33, ""min_samples_leaf"": 10}",0.3147162513025296,True
+B,raw_creatinine,3,XGB,"{""max_depth"": 3, ""n_estimators"": 150, ""min_child_weight"": 10}",0.315086939843309,True
+B,raw_creatinine,3,LGB,"{""num_leaves"": 4, ""n_estimators"": 300, ""min_child_samples"": 50}",0.31557035327626104,True
+B,raw_creatinine,3,CAT,"{""depth"": 6, ""iterations"": 300, ""l2_leaf_reg"": 30}",0.31416611958169927,True
+B,raw_creatinine,4,LR,"{""C"": 0.01}",0.3197564047710296,True
+B,raw_creatinine,4,SPL,"{""C"": 0.001}",0.31478434385441717,True
+B,raw_creatinine,4,RF,"{""max_features"": 0.33, ""min_samples_leaf"": 10}",0.315061097384984,True
+B,raw_creatinine,4,XGB,"{""max_depth"": 2, ""n_estimators"": 300, ""min_child_weight"": 5}",0.3126969837871125,True
+B,raw_creatinine,4,LGB,"{""num_leaves"": 4, ""n_estimators"": 300, ""min_child_samples"": 50}",0.31251391835922937,True
+B,raw_creatinine,4,CAT,"{""depth"": 6, ""iterations"": 300, ""l2_leaf_reg"": 30}",0.31286840115553843,True
+B,raw_creatinine,5,LR,"{""C"": 0.03}",0.32242872887293667,True
+B,raw_creatinine,5,SPL,"{""C"": 0.001}",0.3168451250253511,True
+B,raw_creatinine,5,RF,"{""max_features"": 0.33, ""min_samples_leaf"": 10}",0.3170216314589689,True
+B,raw_creatinine,5,XGB,"{""max_depth"": 2, ""n_estimators"": 300, ""min_child_weight"": 5}",0.31681790586459246,True
+B,raw_creatinine,5,LGB,"{""num_leaves"": 8, ""n_estimators"": 150, ""min_child_samples"": 50}",0.31625230610723354,True
+B,raw_creatinine,5,CAT,"{""depth"": 6, ""iterations"": 300, ""l2_leaf_reg"": 30}",0.3146306973900815,True
+B,raw_creatinine,6,LR,"{""C"": 0.01}",0.31483720335119564,True
+B,raw_creatinine,6,SPL,"{""C"": 0.001}",0.3090616981789297,True
+B,raw_creatinine,6,RF,"{""max_features"": 0.33, ""min_samples_leaf"": 10}",0.3113323734509774,True
+B,raw_creatinine,6,XGB,"{""max_depth"": 3, ""n_estimators"": 300, ""min_child_weight"": 10}",0.30967106055114496,True
+B,raw_creatinine,6,LGB,"{""num_leaves"": 4, ""n_estimators"": 300, ""min_child_samples"": 50}",0.30938887387435576,True
+B,raw_creatinine,6,CAT,"{""depth"": 6, ""iterations"": 300, ""l2_leaf_reg"": 30}",0.30845351493963574,True
+B,raw_creatinine,7,LR,"{""C"": 0.01}",0.314658747180478,True
+B,raw_creatinine,7,SPL,"{""C"": 0.001}",0.3089389087084024,True
+B,raw_creatinine,7,RF,"{""max_features"": 0.33, ""min_samples_leaf"": 10}",0.3099661873405081,True
+B,raw_creatinine,7,XGB,"{""max_depth"": 2, ""n_estimators"": 300, ""min_child_weight"": 5}",0.3088382316452042,True
+B,raw_creatinine,7,LGB,"{""num_leaves"": 16, ""n_estimators"": 150, ""min_child_samples"": 100}",0.308089762716414,True
+B,raw_creatinine,7,CAT,"{""depth"": 6, ""iterations"": 300, ""l2_leaf_reg"": 30}",0.3076223499998383,True
+B,raw_creatinine,8,LR,"{""C"": 0.01}",0.3152389204347552,True
+B,raw_creatinine,8,SPL,"{""C"": 0.001}",0.3090026705391339,True
+B,raw_creatinine,8,RF,"{""max_features"": 0.33, ""min_samples_leaf"": 10}",0.3111647429329715,True
+B,raw_creatinine,8,XGB,"{""max_depth"": 4, ""n_estimators"": 150, ""min_child_weight"": 20}",0.3086924559955394,True
+B,raw_creatinine,8,LGB,"{""num_leaves"": 31, ""n_estimators"": 100, ""min_child_samples"": 100}",0.3083141022636076,True
+B,raw_creatinine,8,CAT,"{""depth"": 6, ""iterations"": 300, ""l2_leaf_reg"": 30}",0.30810197026533115,True
+B,raw_creatinine,9,LR,"{""C"": 0.01}",0.3142163674873829,True
+B,raw_creatinine,9,SPL,"{""C"": 0.001}",0.3084815112834539,True
+B,raw_creatinine,9,RF,"{""max_features"": 0.33, ""min_samples_leaf"": 10}",0.3094581312295073,True
+B,raw_creatinine,9,XGB,"{""max_depth"": 4, ""n_estimators"": 150, ""min_child_weight"": 20}",0.30798071564539725,True
+B,raw_creatinine,9,LGB,"{""num_leaves"": 16, ""n_estimators"": 150, ""min_child_samples"": 100}",0.30759424271982794,True
+B,raw_creatinine,9,CAT,"{""depth"": 6, ""iterations"": 300, ""l2_leaf_reg"": 30}",0.3071144155916684,True
+B,raw_creatinine,10,LR,"{""C"": 0.03}",0.3162256236518174,True
+B,raw_creatinine,10,SPL,"{""C"": 0.001}",0.3105959753990216,True
+B,raw_creatinine,10,RF,"{""max_features"": 0.33, ""min_samples_leaf"": 30}",0.31114862485506306,True
+B,raw_creatinine,10,XGB,"{""max_depth"": 4, ""n_estimators"": 150, ""min_child_weight"": 20}",0.3097437734981438,True
+B,raw_creatinine,10,LGB,"{""num_leaves"": 31, ""n_estimators"": 100, ""min_child_samples"": 100}",0.30934466824659596,True
+B,raw_creatinine,10,CAT,"{""depth"": 6, ""iterations"": 300, ""l2_leaf_reg"": 30}",0.30925234843211863,True
